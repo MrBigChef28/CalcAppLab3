@@ -36,7 +36,16 @@ class Program
                     }
                     break;
                 case "2":
-                    Console.WriteLine("Пункт \"ввести В\" пока в разработке.");
+                    Console.Write("Введите B: ");
+                    if (double.TryParse(Console.ReadLine(), out double parsedB))
+                    {
+                        b = parsedB;
+                        Console.WriteLine($"B = {b}");
+                    }
+                    else
+                    {
+                        Console.WriteLine("Ошибка: введите корректное число.");
+                    }
                     break;
                 case "3":
                     Console.WriteLine("Операция \"+\" пока в разработке.");
