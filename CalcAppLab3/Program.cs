@@ -33,7 +33,7 @@ class Program
                     Console.WriteLine("Операция \"+\" пока в разработке.");
                     break;
                 case "4":
-                    Console.WriteLine("Операция \"-\" пока в разработке.");
+                    Console.WriteLine($"Результат: {a} - {b} = {a - b}");
                     break;
                 case "5":
                     Console.WriteLine("Операция \"*\" пока в разработке.");
