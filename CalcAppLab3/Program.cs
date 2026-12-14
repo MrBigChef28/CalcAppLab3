@@ -24,7 +24,16 @@ class Program
             switch (choice)
             {
                 case "1":
-                    Console.WriteLine("Пункт \"ввести А\" пока в разработке.");
+                    Console.Write("Введите A: ");
+                    if (double.TryParse(Console.ReadLine(), out double parsedA))
+                    {
+                        a = parsedA;
+                        Console.WriteLine($"A = {a}");
+                    }
+                    else
+                    {
+                        Console.WriteLine("Ошибка: введите корректное число.");
+                    }
                     break;
                 case "2":
                     Console.WriteLine("Пункт \"ввести В\" пока в разработке.");
